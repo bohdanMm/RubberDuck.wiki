@@ -6,3 +6,9 @@ The stack memory is responsible for storing the states of the local variables us
 The other important point is that all beans are stateless. That is why, they do not depend on how many threads are using them. 
 # Pessimistic Locking
 Java and Spring provides instruments to handle multiple requests to logic, but to handle data base multiple requests where used pessimistic locking. It uses database mechanisms for reserving more granular exclusive access to the data.
+
+<img width="365" alt="image" src="https://user-images.githubusercontent.com/37384001/202508665-d5f90ade-9366-4850-979a-f40d2f2e8f07.png">
+
+Example of using pessimistic locking into code. There were used tow types of locking:
+* PESSIMISTIC_READ allows us to obtain a shared lock and prevent the data from being updated or deleted.
+* PESSIMISTIC_WRITE allows us to obtain an exclusive lock and prevent the data from being read, updated or deleted.
