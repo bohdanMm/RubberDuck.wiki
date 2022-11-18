@@ -1,3 +1,4 @@
+## Overview
 Each user will be identified based on user account, created and stored in the system. Thus, each user shall pass the registration procedure. 
 When opening the web application in the browser, the "Registration" button will be available to the user when clicking on it, the transition to the registration form will take place. On this form, the user must enter an e-mail address and a password. He will then be redirected to a page where he will fill in his body metrics to calculate his BMI.
 When opening the web application in the browser, the "Login" button will be available to the user. Clicking on it will take you to the login form. On this form, the user must enter an e-mail address and a password. After that, he will be redirected to a page where his menu will be displayed.
