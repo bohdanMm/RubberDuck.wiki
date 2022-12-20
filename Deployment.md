@@ -1,3 +1,7 @@
+# Model
+
+<img width="751" alt="image" src="https://user-images.githubusercontent.com/37384001/208779572-2f6e3822-e3a0-4656-b1fb-119c41c9b523.png">
+
 # Local
 1. Install maven. 
 2. Clone the (https://github.com/bohdanMm/RubberDuck) project by typing git clone https://github.com/bohdanMm/RubberDuck
