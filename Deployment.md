@@ -13,10 +13,13 @@
 6. Go to created App Service Deployment Center and add new Deployment for project.
 7. Wait while deployment is completing.
 8. Check server availability via link https://rubberduckweb.azurewebsites.net/api/enum/genders. 
+
 Result of deployment:
 <img width="550" alt="image" src="https://user-images.githubusercontent.com/37384001/208770771-6b0b16b0-797b-45c1-bbaa-fe75b58a64c9.png">
+
 Setting of deployment:
 <img width="467" alt="image" src="https://user-images.githubusercontent.com/37384001/208770976-be28ffee-5642-4daf-97dc-0145305e670b.png">
+
 Result of build and deploy:
 <img width="756" alt="image" src="https://user-images.githubusercontent.com/37384001/208771018-a69b8745-f18e-4b55-b586-29d5c03b5fd2.png">
 
