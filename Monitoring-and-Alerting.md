@@ -28,3 +28,8 @@ IO reads and writes bytes comparing:
 
 <img width="1155" alt="image" src="https://user-images.githubusercontent.com/37384001/208774644-09242181-0cf5-4afd-9805-d3d4548e1e55.png">
 
+# Alerting
+Alerting rules: 
+
+<img width="1426" alt="image" src="https://user-images.githubusercontent.com/37384001/208775954-5be43e73-30aa-4c7c-a9ec-dae83b50f9ff.png">
+
