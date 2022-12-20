@@ -15,3 +15,8 @@ Comparing 2xx, 3xx and 4xx status codes:
 Amount of connections: 
 
 <img width="1144" alt="image" src="https://user-images.githubusercontent.com/37384001/208773987-22179986-5bbb-434d-b50c-03694264821d.png">
+
+Average response time:
+
+<img width="1142" alt="image" src="https://user-images.githubusercontent.com/37384001/208774409-54f0786e-849b-46fd-a28d-108be3455c03.png">
+
