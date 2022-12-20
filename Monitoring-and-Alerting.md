@@ -24,4 +24,7 @@ Count of threads:
 
 <img width="1164" alt="image" src="https://user-images.githubusercontent.com/37384001/208774492-b87f3635-7b48-4b5d-9129-99d103e01472.png">
 
+IO reads and writes bytes comparing:
+
+<img width="1155" alt="image" src="https://user-images.githubusercontent.com/37384001/208774644-09242181-0cf5-4afd-9805-d3d4548e1e55.png">
 
