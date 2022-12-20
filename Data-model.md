@@ -69,7 +69,16 @@ _* Amount_type_(varchar(64)) is the unit in which the amount of the ingredient w
 # Entity relationship diagram
 
 The Entiry Relationship diagram consists of ten collections. They have different relatationship.
+
 There are relatationship **one to one** between **User** and **Menu**. 
-There are relatationship **one to many** between **User** and **Menu**. 
+
+There are relatationship **one to many** between **Menu** and **Daily_menu**.
+
+There are relatationship **many to many** between:
+* **Daily_menu** and **Dish**
+* **Dish** and **Dish_category**
+* **Dish** and **Ingredient**
+* **User** and **Ingredient**
+For relatationship many to many additional tables was created. They storing id both of entities. Some of them has extra information.
 
 ![image](https://user-images.githubusercontent.com/95054000/208769341-9793f7d0-38ab-4067-938f-5ad41461de92.png)
