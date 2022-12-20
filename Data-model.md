@@ -125,7 +125,7 @@ We use the information we collect to measure and analyze the effectiveness of ou
 We use information you share with us, or that we collect to conduct research, product testing, and troubleshooting to help us operate and improve our products and services.
 
 **3.Sharing information**
-We don`t share information about you. All your information is private and other users can`t see it.
+We dont share information about you. All your information is private and other users cant see it.
 
 **4.How long we keep information?**
 We keep your profile information and content for the duration of your account.
