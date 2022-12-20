@@ -2,6 +2,11 @@
 
 <img width="751" alt="image" src="https://user-images.githubusercontent.com/37384001/208779572-2f6e3822-e3a0-4656-b1fb-119c41c9b523.png">
 
+Web service with HTML pages is an Azure App Service were is deployed HTML pages.
+PostgreSQL is data base deployed via Azure Database for PostgreSQL server.
+Web server is Spring application deployed via App Service. It uses Java 17 and requires connection to DB.
+Monitoring and alerting is used for gathering information about server and display issues.  
+
 # Local
 1. Install maven. 
 2. Clone the (https://github.com/bohdanMm/RubberDuck) project by typing git clone https://github.com/bohdanMm/RubberDuck
