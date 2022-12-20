@@ -82,3 +82,58 @@ There are relatationship **many to many** between:
 For relatationship many to many additional tables was created. They storing id both of entities. Some of them has extra information.
 
 ![image](https://user-images.githubusercontent.com/95054000/208769341-9793f7d0-38ab-4067-938f-5ad41461de92.png)
+
+# Data layer on server side
+
+During the development of the software product for the selection of rational nutrition, classes were created, which are presented in database tables with the help of the Hibernate framework. Namely:
+
+* **IdHolder** - a class that investigates other classes, contains one Id field, which is the primary key.
+* **MainUser** – stores data in the user table.
+* **Ingredient** – stores data in the ingredient table.
+* **Menu** – stores data in the menu table.
+* **DailyMenu** – stores data in the daily_menu table.
+* **DailyDish** – stores data in the daily_dish table.
+* **DishIngredient** – stores data in the dish_ingredient table.
+* **CustomizedIngredient** – stores data in the customized_ingredient table.
+
+Various _**enumeration**_ types were also created, which are necessary for the correct storage and processing of data. Such as:
+* **AmountType** – amount type, indicates why the amount of the component is calculated.
+* **CustomizationType** - indicates whether the user likes a certain product or not, uses the CustomizedIngredient class.
+* **DailyDishType** - used in the DailyDish class and indicates when the dish should be taken.
+* **Gender** – used in the MainUser class and indicates the gender of the user.
+* **Role** - used in the MainUser class and indicates what role the user has.
+* **TrainingRate** – used in the MainUser class and indicates how often the user trains. It is also used to increase the user's daily caloric intake.
+
+# Data Policy
+This policy describes the information we process to support JustEatIt.
+
+**1. What kinds of information do we collect?**
+
+* Information you provide us.
+To provide the JustEatIt, we must process information about you.
+If you create an account, you must provide us with some information so that we can provide our services to you. This includes a name, age, heigh, weight, gender. You can also choose to share your food preference . 
+* Information we collect when you use JustEatIt.
+When you provide other information to JustEatIt, including an email address, we associate that information with your account. 
+
+**2. How we use information**
+
+* Personalize our servise
+We use the information we collect to provide and operate our product. We also use the information we collect to improve and personalize our product and service.
+* Make our product better
+We use the information we collect to measure and analyze the effectiveness of our products and services and to better understand how you use them in order to make them better.
+* Research
+We use information you share with us, or that we collect to conduct research, product testing, and troubleshooting to help us operate and improve our products and services.
+
+**3.Sharing information**
+We don`t share information about you. All your information is private and other users can`t see it.
+
+**4.How long we keep information?**
+We keep your profile information and content for the duration of your account.
+
+**5. Take control**
+You can access, correct, or modify the information you provided to us by editing your profile and adjusting your account settings.
+You can deactivate your account. For up to 30 days after deactivation it is still possible to restore your account if it was accidentally or wrongfully deactivated.
+
+**6. JustEatIt`s Audience**
+
+Our services are not directed to children, and you may not use our services if you are under the age of 13. You must also be old enough to consent to the processing of your personal data in your country (in some countries we may allow your parent or guardian to do so on your behalf).
