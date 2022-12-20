@@ -11,7 +11,7 @@ Threat model can be found [here](https://github.com/bohdanMm/RubberDuck/blob/mas
 **Contributors:** Vasylyna Tarnavska, Vadym Skrypets  
 **Description:** A web application for nutrition planning, hosted on Azure.  
 
-### Threat Model Summary:
+### Threat Model Summary
 
 
 <table>
