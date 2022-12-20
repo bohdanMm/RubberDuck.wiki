@@ -20,3 +20,8 @@ Average response time:
 
 <img width="1142" alt="image" src="https://user-images.githubusercontent.com/37384001/208774409-54f0786e-849b-46fd-a28d-108be3455c03.png">
 
+Count of threads:
+
+<img width="1164" alt="image" src="https://user-images.githubusercontent.com/37384001/208774492-b87f3635-7b48-4b5d-9129-99d103e01472.png">
+
+
