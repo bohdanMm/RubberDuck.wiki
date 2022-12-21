@@ -1,0 +1,1 @@
+![Metrics](https://github.com/bohdanMm/RubberDuck/blob/master/doc/img/Metrics.png)
